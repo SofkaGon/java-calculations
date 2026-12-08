@@ -22,7 +22,6 @@ function renderHeader() {
 
   header.innerHTML = `
     <a class="skip-link" href="#main">Skip to main content</a>
-    <p class="site-title">Java Learning Website</p>
     <nav aria-label="Main">
       <ul>${links}</ul>
     </nav>`;
@@ -30,8 +29,6 @@ function renderHeader() {
 
 function renderFooter() {
   const footer = document.getElementById("site-footer");
-  if (!footer) return;
-  footer.innerHTML = "<p>Java Learning Website</p>";
 }
 
 document.addEventListener("DOMContentLoaded", () => {

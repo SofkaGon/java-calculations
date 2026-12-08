@@ -1,15 +1,14 @@
-/* learn.css - Learn Java page.
-   Structure only: sidebar beside the lesson on wide screens, stacked on narrow ones. */
 
 .learn-layout {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
+  justify-content:center;
 }
 
 @media (min-width: 48em) {
   .learn-layout {
-    grid-template-columns: 18rem 1fr;
+    grid-template-columns: 16rem minmax(0, 800px);
     align-items: start;
   }
 }
@@ -19,6 +18,11 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 1rem;
+}
+
+#lesson-view{
+    width:100%;
+    max-width:850px;
 }
 
 #lesson-search {
@@ -256,3 +260,4 @@ body::after{
  font-size:2rem;
  color:var(--blue);
 }
+

@@ -287,17 +287,21 @@ const CALCULATOR = {
     "Choosing another calculator clears the fields and the previous result.",
   ],
 
-  // Shown only when GitHub can't be reached.
   fallback: {
-    version: "TODO",
-    date: "TODO",
-    fileName: "TODO",
-    size: "TODO",
+    version: "v1.0.0",
+    date: "December 8, 2026",
+    fileName: "java-calculator-v1.0.zip",
+    size: "17.2 KB",
     sha256: "",
     changelog: [
-      // { version: "1.0.0", date: "2026-01-01", notes: ["First release"] },
-    ],
-  },
+      {
+        version: "v1.0.0",
+        notes: [
+          "First release, includes source code for java calculator"
+        ]
+      }
+    ]
+  }
 };
 
 /* ---------- helpers ---------- */
@@ -400,16 +404,7 @@ function renderStatic() {
 
   renderFeatures("");
 
-  const shots = clear("screenshot-list");
-  if (CALCULATOR.screenshots.length === 0) {
-    shots.appendChild(el("p", "Screenshots will be added soon."));
-  }
-  CALCULATOR.screenshots.forEach((s) => {
-    const fig = el("figure");
-    fig.appendChild(el("img", null, { src: s.src, alt: s.alt, loading: "lazy" }));
-    if (s.caption) fig.appendChild(el("figcaption", s.caption));
-    shots.appendChild(fig);
-  });
+
 
   const req = clear("requirements-list");
   CALCULATOR.requirements.forEach((r) => req.appendChild(el("li", r)));
@@ -440,12 +435,8 @@ function renderStatic() {
   // Link to the Releases page. Until repo.owner / repo.name are set above, the
   // link stays inactive (no href) instead of pointing back at this page.
   const link = byId("releases-link");
-  if (repoIsConfigured()) {
-    link.href = repoUrl() + "/releases";
-  } else {
-    link.removeAttribute("href");
-    link.after(" (repository not set yet)");
-  }
+  link.href =
+    "https://github.com/SofkaGon/java-calculations/releases/tag/v1.0.0";
 }
 
 /* ---------- release info ---------- */
@@ -466,11 +457,15 @@ function renderRelease(info) {
   });
 
   const area = clear("download-link-area");
-  if (info.url) {
-    area.appendChild(el("a", `Download ${info.fileName} (version ${info.version})`, { href: info.url }));
-  } else {
-    area.textContent = "The download link will appear once the first release is published.";
-  }
+  area.appendChild(
+    el(
+      "a",
+      "Download Java Calculator v1.0.0",
+      {
+        href: "https://github.com/user-attachments/files/36052760/java-calculator-v1.0.zip"
+      }
+    )
+  );
 }
 
 function renderChangelog(entries) {

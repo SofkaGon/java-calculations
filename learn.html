@@ -9,40 +9,46 @@
   <script src="main.js" defer></script>
   <script src="lessons.js" defer></script>
   <script src="learn.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
 </head>
 <body>
   <header id="site-header"></header>
 
   <main id="main">
-    <h1>Learn Java</h1>
+    <div class="page">
 
-    <div class="learn-layout">
-      <aside id="lesson-sidebar" aria-label="Lessons">
-        <div id="progress-area">
-          <p id="progress-text">Progress: 0 of 0 lessons</p>
-          <progress id="progress-bar" value="0" max="1"></progress>
-          <p id="all-done" hidden>All lessons completed! Next: <a href="calculator.html">Java Calculator</a></p>
-        </div>
+      <h1>Learn Java</h1>
 
-        <label for="lesson-search">Search lessons</label>
-        <input type="search" id="lesson-search" placeholder="e.g. loop, Scanner, if">
+      <div class="learn-layout">
+        <aside id="lesson-sidebar" aria-label="Lessons">
+          <div id="progress-area">
+            <p id="progress-text">Progress: 0 of 0 lessons</p>
+            <progress id="progress-bar" value="0" max="1"></progress>
+            <p id="all-done" hidden>All lessons completed! Next: <a href="calculator.html">Java Calculator</a></p>
+          </div>
 
-        <nav id="lesson-list" aria-label="Lesson list"></nav>
+          <label for="lesson-search">Search lessons</label>
+          <input type="search" id="lesson-search" placeholder="e.g. loop, Scanner, if">
 
-        <button type="button" id="reset-progress">Reset progress</button>
-      </aside>
+          <nav id="lesson-list" aria-label="Lesson list"></nav>
 
-      <article id="lesson-view" aria-live="polite">
-        <noscript>This page needs JavaScript to show the lessons.</noscript>
-      </article>
+          <button type="button" id="reset-progress">Reset progress</button>
+        </aside>
+
+        <article id="lesson-view" aria-live="polite">
+          <noscript>This page needs JavaScript to show the lessons.</noscript>
+        </article>
+      </div>
+
+      <nav id="other-pages" aria-label="Other pages">
+        <ul>
+          <li><a href="index.html">Introduction to Java</a></li>
+          <li><a href="calculator.html">Java Calculator</a></li>
+        </ul>
+      </nav>
     </div>
-
-    <nav id="other-pages" aria-label="Other pages">
-      <ul>
-        <li><a href="index.html">Introduction to Java</a></li>
-        <li><a href="calculator.html">Java Calculator</a></li>
-      </ul>
-    </nav>
   </main>
 
   <footer id="site-footer"></footer>
