@@ -5,6 +5,8 @@ My first java project, all rights reserved SofkaGon
 Hoping to update UI eventually and add more colour schemes to both java app calculator and website itself!
 Stay put for updates!
 
+All extra files that were used for learn code section comes from learnJava Folder, some of my old files were renaimed but there content is still part of my final project.
+
 To open the calculator app, download the zip from calculator webpage and follow the instractions included there:
 (Compile:
 javac Calculator.java
